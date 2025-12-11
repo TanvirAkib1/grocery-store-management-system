@@ -1,0 +1,32 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "axe/name-role-value": [
+      "default",
+      {
+        "button-name": "off"
+      }
+    ],
+    "axe/forms": [
+      "default",
+      {
+        "label": "off",
+        "select-name": "off"
+      }
+    ],
+    "meta-viewport": "off"
+  },
+  "browserslist": [
+    "defaults",
+    "not ie 11",
+    "not and_chr <= 141",
+    "not chrome <= 141",
+    "not edge <= 141",
+    "not ios_saf <= 26",
+    "not opera <= 122",
+    "not safari <= 26",
+    "not samsung <= 28"
+  ]
+}

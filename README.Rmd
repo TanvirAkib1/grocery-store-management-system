@@ -1,0 +1,49 @@
+---
+title: "Grocery Store Managmenet System"
+author: "MD TANVIR ISLAM AKIB"
+date: "2025-12-11"
+output: html_document
+---
+
+# 🛒 Grocery Store Management System (GSMS)
+
+A comprehensive web-based application designed to manage the day-to-day operations of a grocery store. This system handles inventory management, order processing, and unit measurement configurations using a Flask backend and MySQL database.
+
+## 🚀 Features
+
+* **Dashboard:** View a comprehensive list of all past orders with total costs and dates.
+* **Product Management:**
+    * Add, Update, and Delete products.
+    * Set prices per unit.
+    * Assign specific Units of Measure (UOM) to products.
+* **Order Management:**
+    * Create new orders dynamically.
+    * Add multiple products to a single order.
+    * Real-time calculation of item totals and grand totals.
+    * Save orders directly to the database.
+* **UOM Management:**
+    * Configure new Units of Measure (e.g., Kg, Liter, Pc) with specific codes.
+
+## 🛠️ Tech Stack
+
+* **Frontend:** HTML5, CSS3, Bootstrap 3, JavaScript (jQuery).
+* **Backend:** Python, Flask (Microframework).
+* **Database:** MySQL.
+* **API:** RESTful JSON APIs.
+
+## 📂 Project Structure
+
+```bash
+Grocery-Store-Management-System/
+├── backend/
+│   ├── server.py            # Main Flask Server
+│   ├── sql_connection.py    # Database Connection Configuration
+│   ├── products_dao.py      # Data Access Object for Products
+│   ├── orders_dao.py        # Data Access Object for Orders
+│   └── uom_dao.py           # Data Access Object for UOM
+├── css/                     # Custom Stylesheets
+├── js/                      # Frontend Logic (dashboard.js, order.js, etc.)
+├── index.html               # Dashboard
+├── manage-product.html      # Product Management Page
+├── order.html               # New Order Page
+└── README.md                # Project Documentation
